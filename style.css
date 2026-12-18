@@ -1,0 +1,170 @@
+/* ESTILOS GENERALES */
+body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ENCABEZADO */
+header {
+    background: linear-gradient(135deg, #1e1b4b, #312e81);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #cbd5e1;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+.navbar {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.navbar-brand {
+    color: #38bdf8 !important;
+}
+
+.nav-link {
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* SECCIONES */
+main section {
+    background-color: #1e293b;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+main h2 {
+    color: #38bdf8;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+main h3 {
+    color: #a78bfa;
+}
+
+/* IMÁGENES RESPONSIVAS */
+main img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+/* ENLACES */
+main a {
+    color: #38bdf8;
+}
+
+main a:hover {
+    color: #a78bfa;
+}
+
+/* TARJETAS BOOTSTRAP */
+.card {
+    background-color: #334155;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: #38bdf8;
+}
+
+/* BOTONES */
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+/* FORMULARIOS */
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+/* CONTENIDO MULTIMEDIA */
+iframe {
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+/* INFORMACIÓN COMPLEMENTARIA */
+aside {
+    background-color: #312e81;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #020617;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+/* DISEÑO RESPONSIVO PARA CELULARES */
+@media (max-width: 768px) {
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 10px;
+    }
+
+    main section {
+        padding: 20px 15px;
+    }
+
+    main h2 {
+        font-size: 1.5rem;
+    }
+}
